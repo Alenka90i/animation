@@ -1,0 +1,21 @@
+body{
+    background-image: url(i.png);
+    background-size: cover;
+
+}
+.car{
+ position: relative;
+ top: 65vh;
+ animation-name: anim; 
+animation-duration: 3s;
+width: 700px;
+}
+@keyframes anim {
+0%{
+    left: 0%;
+}
+100%{
+    left: 83%
+}
+}
+
